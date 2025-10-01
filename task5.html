@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio Web App</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:sans-serif;line-height:1.6;background:#fff;color:#333;transition:background 0.3s,color 0.3s}
+    header{background:#007acc;color:#fff;padding:2rem;text-align:center}
+    header h1{margin-bottom:0.5rem}
+    nav{background:#333;display:flex;justify-content:center;flex-wrap:wrap}
+    nav a{color:#fff;padding:1rem;text-decoration:none;transition:background 0.3s}
+    nav a:hover{background:#444}
+    main{padding:2rem;max-width:1200px;margin:auto}
+    h2{text-align:center;margin-bottom:1rem}
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem}
+    .card{background:#f9f9f9;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.1);overflow:hidden;transition:transform 0.2s}
+    .card:hover{transform:scale(1.02)}
+    .card img{width:100%;height:200px;object-fit:cover;display:block}
+    .card .content{padding:1rem}
+    .card h3{margin-bottom:0.5rem}
+    @media(max-width:500px){nav a{padding:0.75rem}}
+    .section{text-align:center;margin-bottom:3rem}
+    footer{text-align:center;padding:1rem;background:#eee;margin-top:2rem}
+    .dark{background:#121212;color:#eee}
+    body.dark nav{background:#222}
+    body.dark .card{background:#1e1e1e;color:#ccc}
+    body.dark header{background:#111}
+    button.toggle{margin-top:1rem;padding:0.5rem 1rem;border:none;background:#fff;color:#007acc;cursor:pointer;border-radius:4px}
+    button.toggle:hover{background:#f0f0f0}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>John Doe</h1>
+    <p>Frontend Developer | JavaScript | HTML | CSS</p>
+    <button class="toggle" onclick="toggleDarkMode()">Toggle Dark Mode</button>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p style="max-width:700px;margin:1rem auto;">
+        I'm a passionate web developer focused on building responsive, accessible, and user-friendly websites. I love working with JavaScript, HTML, and CSS to bring interactive ideas to life.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="projects">
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=800&q=80" alt="E-commerce Project" loading="lazy">
+          <div class="content">
+            <h3>E-commerce Site</h3>
+            <p>A responsive online store with product filtering, cart, and checkout functionality.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src=https://images.unsplash.com/photo-1593950327639-cdbcd7cbe4e4
+loading="lazy">
+          <div class="content">
+            <h3>Weather App</h3>
+            <p>Built a weather forecast app using real-time weather API and JavaScript with location search.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1605379399642-870262d3d051?auto=format&fit=crop&w=800&q=80" alt="Portfolio" loading="lazy">
+          <div class="content">
+            <h3>Portfolio Website</h3>
+            <p>A dynamic personal portfolio to showcase my skills, projects, and contact info.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" alt="Admin Dashboard" loading="lazy">
+          <div class="content">
+            <h3>Admin Dashboard</h3>
+            <p>A responsive admin panel with charts, stats, and user management tools.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact Me</h2>
+      <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+      <p>GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></p>
+      <p>LinkedIn: <a href="https://linkedin.com/in/yourname" target="_blank">linkedin.com/in/yourname</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    &copy; 2025 John Doe. All rights reserved.
+  </footer>
+
+  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle('dark');
+    }
+  </script>
+
+</body>
+</html>
